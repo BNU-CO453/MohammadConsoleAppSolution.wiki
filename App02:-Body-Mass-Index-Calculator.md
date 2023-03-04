@@ -87,8 +87,13 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Limitation: Less available input methods 
+The BMI calculator that is currently available can only handle metric and imperial values, which limits its applicability to users who prefer alternative measuring systems. This might be improved by the programme adding support for additional units like kilos, pounds, and stones.
+2. Extension: History of BMI Graph 
+By including a function that charts the user's BMI history through time, the application could be made better. Users would be able to see their development and make better judgements regarding their fitness and health objectives thanks to this
+3. Single user interface as a drawback 
+One user may only calculate their BMI at a time using the present programme. Adding support for multiple user accounts would be an upgrade, enabling each user to save their BMI results and monitor their development over time.
+4. Limitation: Age range is constrained 
+The BMI calculator app presently only serves adults, which limits its applicability to people under the age of 18. Expanding the application's age range to cover kids and teenagers would be a change that would provide families more alternatives for tracking their family members' health.
+5.Extension: Recommendations for health 
+Based on a user's BMI score, the programme could expand its usefulness by offering health advice. For instance, the programme can offer a target weight range, make dietary suggestions, or recommend exercises to help the user meet their BMI objectives.
