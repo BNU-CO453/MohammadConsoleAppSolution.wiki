@@ -48,7 +48,9 @@ The student should add a Class diagram of their completed App01 here*
 One Sample Conversion with valid data
 *The student must replace this screen shot with a similar one containing their name.*
 
-![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%203%20Conversion.png)
+
+![](https://user-images.githubusercontent.com/114746600/222916410-57b753ec-e932-4175-a287-34e7b4a0f1bd.png)
+
 ### Screen Shot 2 
 Entering an invalid distance. 
 This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
