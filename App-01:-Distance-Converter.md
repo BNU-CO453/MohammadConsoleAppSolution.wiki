@@ -39,8 +39,7 @@ Only one of the the following features is required to achieve an outstanding app
 ## UML Design
 ### Activity Diagram
 *The student should replace this diagram with their own activity or use case diagram using a different colour other than blue.*
-![Activity Diagram][
-](https://github.com/BNU-CO453/MohammadConsoleAppSolution/commit/ea2a0c4763711b5dda8d87ea546adfcddba3637b#diff-f43d9dc67a198509035cfc1bae9f851fbc2b41e9131ff52b596b1bfdae06b713)
+![Activity Diagram]![](https://github.com/BNU-CO453/MohammadConsoleAppSolution/commit/ea2a0c4763711b5dda8d87ea546adfcddba3637b#diff-f43d9dc67a198509035cfc1bae9f851fbc2b41e9131ff52b596b1bfdae06b713)
 The student should add a Class diagram of their completed App01 here*
 
 ## Required Screen Shots
