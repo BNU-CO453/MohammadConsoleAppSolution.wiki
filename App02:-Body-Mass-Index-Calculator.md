@@ -66,8 +66,12 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
    
 ![](https://raw.githubusercontent.com/BNU-CO453/MohammadConsoleAppSolution/ea2a0c4763711b5dda8d87ea546adfcddba3637b/Screenshot%202023-03-04%20at%2014.25.21.png)
+
 ![](https://raw.githubusercontent.com/BNU-CO453/MohammadConsoleAppSolution/ea2a0c4763711b5dda8d87ea546adfcddba3637b/Screenshot%202023-03-04%20at%2014.25.46.png)
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Output.jpg" width=400" />     
+
+
+![](https://user-images.githubusercontent.com/114746600/222914647-d8988fca-b6d5-400c-b24c-3bb1bc234267.png)
+   
     
 ### BMI Chart Used
 
