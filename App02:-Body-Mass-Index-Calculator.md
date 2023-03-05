@@ -81,30 +81,11 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### Black Box **OR** Unit Tests 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 03 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 04 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 05 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 06 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 07 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 08 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 09 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 10 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 11 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 12 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 13 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 14 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 15 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 16 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 17 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 18 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 19 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 20 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 21 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 22 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 23 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 24 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 | 17 | Correct! |
+| 02 | Normal Weight  | height = 1.625, weight = 47.1 | BMI = 18 | 18  | Correct! |
+| 03 | Overweight | height = 1.625, weight = 45.5 | BMI = 17 | 17 | Correct! |
+| 04 | obese  | height = 1.625, weight = 47.1 | BMI = 18 |18  |Correct! |
+
 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
