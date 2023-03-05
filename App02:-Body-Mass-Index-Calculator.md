@@ -11,7 +11,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ## Basic Features (aprox. 45%)
 1. Output a heading and a introduction explaining the application
 2. Prompts the use to enter their weight and height.
-3. Calculates and displays their BMI value.
+3. Calculates and display their BMI value.
     * BMI = (weight in kg) / (height in metres)<sup>2</sup>
 6. Outputs the WHO (World Health Organisation) weight status as illustrated below
 
@@ -96,9 +96,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 The BMI calculator that is currently available can only handle metric and imperial values, which limits its applicability to users who prefer alternative measuring systems. This might be improved by the programme adding support for additional units like kilos, pounds, and stones.
 2. Extension: History of BMI Graph 
 By including a function that charts the user's BMI history through time, the application could be made better. Users would be able to see their development and make better judgements regarding their fitness and health objectives thanks to this
-3. Single user interface as a drawback 
+3. Single-user interface as a drawback 
 One user may only calculate their BMI at a time using the present programme. Adding support for multiple user accounts would be an upgrade, enabling each user to save their BMI results and monitor their development over time.
 4. Limitation: Age range is constrained 
-The BMI calculator app presently only serves adults, which limits its applicability to people under the age of 18. Expanding the application's age range to cover kids and teenagers would be a change that would provide families more alternatives for tracking their family members' health.
-5.Extension: Recommendations for health 
-Based on a user's BMI score, the programme could expand its usefulness by offering health advice. For instance, the programme can offer a target weight range, make dietary suggestions, or recommend exercises to help the user meet their BMI objectives.
+The BMI calculator app presently only serves adults, which limits its applicability to people under the age of 18. Expanding the application's age range to cover kids and teenagers would be a change that would provide families with more alternatives for tracking their family members' health.
+5. Extension: Recommendations for health  Based on a user's BMI score, the programme could expand its usefulness by offering health advice. For instance, the programme can offer a target weight range, make dietary suggestions, or recommend exercises to help the user meet their BMI objectives.
