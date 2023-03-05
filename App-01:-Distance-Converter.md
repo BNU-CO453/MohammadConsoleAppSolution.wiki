@@ -1,6 +1,6 @@
 # App01: Distance Converter
 ## Description
-This App allows the user to convert distances measured in one unit of distance into another unit of distance, for example it will convert a distance measured in miles into the same distance measured in feet.
+This App allows the user to convert distances measured in one unit of distance into another unit of distance, for example, it will convert a distance measured in miles into the same distance measured in feet.
 
 ## User Requirements 
 ### Basic Features (45%)
@@ -67,17 +67,17 @@ For the advanced features there should be 6 unit tests and the screen shot below
 
 ![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
 
-*This screen shot needs replacing by the students own unit testing*
+*This screenshot needs replacing by the students' own unit testing*
 
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 2.0 | 10560 |  | |
-| 02 | Feet to Miles | feet = 10560 | 2.0 |  | |
-| 03 | Miles to Metres | metres = 2.0 | 3218.69 |  | |
-| 04 | Metres to Miles | metres = 3218.69 | 2.0 |  | |
-| 05 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
-| 06 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
+| 01 | Miles to Feet | miles = 2.0 | 10560 | 10560 | correct!|
+| 02 | Feet to Miles | feet = 10560 | 2.0 | 2.0 | correct!|
+| 03 | Miles to Metres | metres = 2.0 | 3218.69 | 3218.6 |Correct! |
+| 04 | Metres to Miles | metres = 3218.69 | 2.0 | 2.0000062137273664 Mile  | correct |
+| 05 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56168 | Correct! |
+| 06 | Feet to Metres | feet = 6.56168 | 2.0 | 2,0 | Correct! |
 
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
@@ -88,8 +88,8 @@ For the advanced features there should be 6 unit tests and the screen shot below
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Limited Unit Options: The distance calculator app might only offer a few different units that can be converted. This might make it less useful for those who need to convert uncommon units or units used just in particular fields or areas.
+2. More Units: The software might be enhanced to support extra units, like astronomical units or light years, for measuring distance.
+3. Possibilities for Customization: The app might let users alter the user interface, the number of units displayed, or their preferences to better fit their requirements.
+4. Restrictions due to language: If the app only supports one language, it could be challenging for users who aren't native speakers to use or understand the programme.
+5. In order to reach a larger audience, the software might be made available in a variety of languages.
