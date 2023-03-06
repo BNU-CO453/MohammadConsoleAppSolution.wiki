@@ -85,6 +85,15 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 02 | Normal Weight  | height = 1.625, weight = 47.1 | BMI = 18 | 18  | Correct! |
 | 03 | Overweight | height = 1.625, weight = 45.5 | BMI = 17 | 17 | Correct! |
 | 04 | obese  | height = 1.625, weight = 47.1 | BMI = 18 |18  |Correct! |
+|05 |underweight |height = 5.5 |weight |------|------|
+|06|Normal|------|------|------|------|
+|07|Obses |------|------|------|------|
+|08|Normal |------|------|------|------|
+|09|Normal|------|------|------|------|
+|10|Normal |------|------|------|------|
+|11|Obses |------|------|------|------|
+|12|Underweight|------|------|------|------|
+
 
 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
