@@ -85,14 +85,14 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 02 | Normal Weight  | height = 1.625, weight = 47.1 | BMI = 18 | 18  | Correct! |
 | 03 | Overweight | height = 1.625, weight = 45.5 | BMI = 17 | 17 | Correct! |
 | 04 | obese  | height = 1.625, weight = 47.1 | BMI = 18 |18  |Correct! |
-|05 |underweight |height = 5.5 |weight |------|------|
-|06|Normal|------|------|------|------|
-|07|Obses |------|------|------|------|
-|08|Normal |------|------|------|------|
-|09|Normal|------|------|------|------|
-|10|Normal |------|------|------|------|
-|11|Obses |------|------|------|------|
-|12|Underweight|------|------|------|------|
+|05 |underweight | height = 1.68, weight = 45 | BMI = 16 |16| Correct! |
+|06|Normal|height = 1.75, weight = 65|BMI = 21.22|21.22|Correct!|
+|07|Obses |height = 1.80, weight = 100|BMI = 30.86|30.86|Correct!|
+|08|Normal |height = 1.65, weight = 57|BMI = 20.93|20.93|Correct!|
+|09|Normal|height = 1.70, weight = 68|BMI = 23.53||23.53|Correct!|
+|10|Normal |height = 1.85, weight = 80|BMI = 23.37|23.37|Correct!|
+|11|Obses |height = 1.60, weight = 85|BMI = 33.2|33.2|Correct!|
+|12|Underweight|height = 1.55, weight = 40|BMI = 16.62|16.62|Correct!|
 
 
 
