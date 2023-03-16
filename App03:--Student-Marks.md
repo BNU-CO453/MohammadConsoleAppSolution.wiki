@@ -30,6 +30,7 @@ The first version of this application will allow a tutor to enter a single mark 
 *to be inserted by the student*
 ## Testing
 
+![](https://user-images.githubusercontent.com/114746600/225777198-55ab2a25-853e-44f3-909a-a4c2b995a6bf.png)
 ### Console Screen Shot
 *Screen shots to be inserted by the student, should include examples of each of the 3 output methods using a unique list of student names*
 
