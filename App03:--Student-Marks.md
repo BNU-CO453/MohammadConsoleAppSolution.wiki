@@ -43,21 +43,13 @@ The first version of this application will allow a tutor to enter a single mark 
 | 03 | Test invalid input - out of range (less than 0) | -5" | Error Message & & repeat | Invalid try again!  |Correct! |
 |04 |Test valid input - leading/trailing whitespaces |" 90 "|90 Grade A Upper Class|90 Grade A Upper Class |Correct|
 |05 |Test valid input - decimal|"65.5"||65 Grade B Upper Class|65 Grade B Upper Class| Correct!
-|06 |-----|------|------|------|------|
-|07 |-----|------|------|------|------|
-|08 |-----|------|------|------|------|
-|09 |-----|------|------|------|------|
-|10 |-----|------|------|------|------|
-|11 |-----|------|------|------|------|
-|12 |-----|------|------|------|------|
-|13 |-----|------|------|------|------|
-|14 |-----|------|------|------|------|
-|15 |-----|------|------|------|------|
-|16 |-----|------|------|------|------|
-|17 |-----|------|------|------|------|
-|18 |-----|------|------|------|------|
-|19 |-----|------|------|------|------|
-|20 |-----|------|------|------|------|
+|06 |Test output marks|2 from Display Menu |All in Put Data will Display|Luke Grade=22 Student Grade = F Student Class = Referred |Correct!|
+|07 |Test with valid input |Mark scored 33 |All in Put Data will Display |Evan  Grade=33 Student Grade = F Student Class = Referred| Correct!|
+|08 |Test with valid input |Qasim scored 11 |All in Put Data will Display |Qasim Grade= 11
+Student Grade = F Student Class = Referred| Correct!|
+|09 |Test with invalid input |-10 | Invalid Input error Message |Invalid Input error Message|Correct!|
+|10 |Test with invalid input |-1|Invalid Input error Message |Invalid Input error Message|Correct!|
+
 
 
 ### Console Screen Shot
