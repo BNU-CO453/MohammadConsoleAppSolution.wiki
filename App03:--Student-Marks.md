@@ -55,8 +55,8 @@ The first version of this application will allow a tutor to enter a single mark 
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Improvement:- improvement Smartphone application A mobile version of the student mark application might be added, giving teachers and students access to course details, grades, and assignments wherever they are.
+2. limitation:- Restricted Grading System: The application's present version only permits the use of a simple grading system. A more thorough grading system that can accept various grading techniques and scales, such as weighted grading, curve grading, and pass/fail to grade, should be included in later iterations.
+3. Improvement:- Gamification: Including a point-based or reward system in the programme can encourage students to use it more frequently and work to raise their grades.
+4. limitation:- Limited Accessibility: If the course is only accessible on a small number of platforms or devices, the number of students who can use it effectively may be limited.
+5.  Extension:-Advanced data analysis: The programme could be expanded to provide more in-depth analysis of the information gathered, such as predictive analytics or individualised advice for improvement.
