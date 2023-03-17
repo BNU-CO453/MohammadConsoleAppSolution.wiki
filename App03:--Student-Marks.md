@@ -32,8 +32,21 @@ The first version of this application will allow a tutor to enter a single mark 
 ### Console Screen Shot
 *Screen shots to be inserted by the student, should include examples of each of the 3 output methods using a unique list of student names*
 
+ ### First Option Method InputMarks
 
 ![](https://user-images.githubusercontent.com/114746600/225782973-c72dab8e-a68d-488b-a250-335f2b699bcb.png)
+
+###  Second Option Method OutputMarks
+
+![](https://user-images.githubusercontent.com/114746600/225783237-c7edbc6f-facf-41e3-912e-c7d4420d7418.png)
+
+### Third Option Method Output Stats Marks
+
+![](https://user-images.githubusercontent.com/114746600/225783844-24f3b0bd-fef1-4126-9539-571312ceef0d.png)
+
+### Fourth Option Method Output Grade Profile & Percentage Calculated.
+
+![](https://user-images.githubusercontent.com/114746600/225784423-67a5706d-4bbb-49b6-aa7a-2e7495213762.png)
 
 ### Results of Unit Testing
 ![](https://user-images.githubusercontent.com/114746600/225777198-55ab2a25-853e-44f3-909a-a4c2b995a6bf.png)
