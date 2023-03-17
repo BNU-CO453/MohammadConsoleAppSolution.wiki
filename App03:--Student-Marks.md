@@ -34,7 +34,7 @@ The first version of this application will allow a tutor to enter a single mark 
 
 ![](https://user-images.githubusercontent.com/114746600/225797445-c3ed182c-35e3-498c-913c-3a3eb716f744.png)
 
-## Testing & Blackbored testing 
+## Testing & Blackbox Testing 
 ### Invalid & Input and Output Black Box
 | Test No | Test Description  | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
