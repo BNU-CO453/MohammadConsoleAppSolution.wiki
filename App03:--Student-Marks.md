@@ -31,11 +31,12 @@ The first version of this application will allow a tutor to enter a single mark 
 ### UML: Class Diagram 
 
 
-![](https://user-images.githubusercontent.com/114746600/225796870-52528ae9-33ae-4925-9351-c35baddd23aa.png)
+
+![](https://user-images.githubusercontent.com/114746600/225797445-c3ed182c-35e3-498c-913c-3a3eb716f744.png)
 
 ## Testing
 ### Console Screen Shot
-*Screen shots to be inserted by the student, should include examples of each of the 3 output methods using a unique list of student names*
+*Screenshots to be inserted by the student, should include examples of each of the 3 output methods using a unique list of student names*
 
  ### First Option Method InputMarks
 
