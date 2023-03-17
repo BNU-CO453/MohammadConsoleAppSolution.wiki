@@ -34,9 +34,33 @@ The first version of this application will allow a tutor to enter a single mark 
 
 ![](https://user-images.githubusercontent.com/114746600/225797445-c3ed182c-35e3-498c-913c-3a3eb716f744.png)
 
-## Testing
+## Testing & Blackbored testing 
+### Invalid Black Box
+| Test No | Test Description  | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Test valid input  | "85" | 85 Grade A Upper Class| 85 Grade A Upper Class |Correct! |
+| 02 | Test invalid input - non-numeric | "abc | Error Message & repeat |  Invalid try Again!   | Correct! |
+| 03 | Test invalid input - out of range (less than 0) | -5" | Error Message & & repeat | Invalid try again!  |Correct! |
+|04 |Test valid input - leading/trailing whitespaces |" 90 "|90 Grade A Upper Class|90 Grade A Upper Class |Correct|
+|05 |Test valid input - decimal|"65.5"||65 Grade B Upper Class|65 Grade B Upper Class| Correct!
+|06 |-----|------|------|------|------|
+|07 |-----|------|------|------|------|
+|08 |-----|------|------|------|------|
+|09 |-----|------|------|------|------|
+|10 |-----|------|------|------|------|
+|11 |-----|------|------|------|------|
+|12 |-----|------|------|------|------|
+|13 |-----|------|------|------|------|
+|14 |-----|------|------|------|------|
+|15 |-----|------|------|------|------|
+|16 |-----|------|------|------|------|
+|17 |-----|------|------|------|------|
+|18 |-----|------|------|------|------|
+|19 |-----|------|------|------|------|
+|20 |-----|------|------|------|------|
+
+
 ### Console Screen Shot
-*Screenshots to be inserted by the student, should include examples of each of the 3 output methods using a unique list of student names*
 
  ### First Option Method InputMarks
 
