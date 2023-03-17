@@ -45,8 +45,7 @@ The first version of this application will allow a tutor to enter a single mark 
 |05 |Test valid input - decimal|"65.5"|65 Grade B Upper Class|65 Grade B Upper Class| Correct!
 |06 |Test output marks|2 from Display Menu |All in Put Data will Display|Luke Grade=22 Student Grade = F Student Class = Referred |Correct!|
 |07 |Test with valid input |Mark scored 33 |All in Put Data will Display |Evan  Grade=33 Student Grade = F Student Class = Referred| Correct!|
-|08 |Test with valid input |Qasim scored 11 |All in Put Data will Display |Qasim Grade= 11
-Student Grade = F Student Class = Referred| Correct!|
+|08 |Test with valid input |Qasim scored 11 |All in Put Data will Display |Qasim Grade= 11 Student Grade = F Student Class = Referred| Correct!|
 |09 |Test with invalid input |-10 | Invalid Input error Message |Invalid Input error Message|Correct!|
 |10 |Test with invalid input |-1|Invalid Input error Message |Invalid Input error Message|Correct!|
 
