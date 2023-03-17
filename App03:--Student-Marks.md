@@ -29,7 +29,10 @@ The first version of this application will allow a tutor to enter a single mark 
 ![](https://user-images.githubusercontent.com/114746600/225787210-944b5a83-4905-47c1-94d8-93902bed857e.png)
 
 ### UML: Class Diagram 
-*to be inserted by the student*
+
+
+![](https://user-images.githubusercontent.com/114746600/225796870-52528ae9-33ae-4925-9351-c35baddd23aa.png)
+
 ## Testing
 ### Console Screen Shot
 *Screen shots to be inserted by the student, should include examples of each of the 3 output methods using a unique list of student names*
